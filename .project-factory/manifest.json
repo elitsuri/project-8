@@ -1,0 +1,18 @@
+{
+  "project_name": "\u05e6\u05d9\u05e0\u05d5\u05e8-\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd-\u05d7\u05d9",
+  "generated_at": "2026-04-23T14:18:02.865477+00:00",
+  "quality_profile": "production",
+  "documentation_policy": {
+    "no_emoji": true,
+    "plain_markdown": true
+  },
+  "stack": [
+    "go"
+  ],
+  "file_count": 85,
+  "artifacts": {
+    "readme": "README.md",
+    "architecture_doc": "docs/ARCHITECTURE.md",
+    "operations_doc": "docs/OPERATIONS.md"
+  }
+}
